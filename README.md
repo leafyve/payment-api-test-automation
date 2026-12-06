@@ -77,7 +77,7 @@ In the concurrency test, an event pauses the first transaction immediately after
 | --- | --- |
 | Local pytest | **10 passed** on Windows with Python 3.12 and PostgreSQL 17.12. Eight HTTP tests, one PostgreSQL export test, and one file reconciliation test. JUnit recorded zero failures, errors, and skips. FastAPI and Starlette emitted two dependency deprecation warnings. |
 | Local PowerShell demo | `refund-a` returned `201` and `refund-b` returned `409 refund_limit_exceeded`. The demo read one SGD 70.00 refund and SGD 30.00 remaining. Either request may win a fresh race. |
-| Hosted GitHub Actions | The workflow provisions PostgreSQL and uploads `postgres-junit`. [Workflow runs](https://github.com/leafyve/payment-api-test-automation/actions/workflows/integration.yml) |
+| Hosted GitHub Actions | **10 passed** on the GitHub-hosted Ubuntu runner with a PostgreSQL 17 service. The downloaded `postgres-junit` artifact recorded zero failures, errors, and skips. [Verified run](https://github.com/leafyve/payment-api-test-automation/actions/runs/47618984728) · [Workflow history](https://github.com/leafyve/payment-api-test-automation/actions/workflows/integration.yml) |
 | Snowflake | Export and replay verified locally. An authorized Snowflake connection was unavailable, so live warehouse execution is pending. |
 
 Local evidence is in `test-results/junit.xml`, `test-results/demo.txt`, and `test-results/reporting/postgres_daily.csv`. These files are generated locally and ignored by Git.
