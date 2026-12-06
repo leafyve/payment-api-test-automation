@@ -1,0 +1,4 @@
+day_utc,currency,captured_minor,refunded_minor,net_minor
+2026-01-01,SGD,10000,0,10000
+2026-01-02,SGD,0,7000,-7000
+2026-01-02,USD,2500,500,2000
